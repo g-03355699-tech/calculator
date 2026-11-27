@@ -1,6 +1,6 @@
 // Service worker: simpan fail app supaya kalkulator boleh dibuka tanpa internet.
 // Tukar VERSION setiap kali fail app dikemas kini.
-const VERSION = 'kalkulator-v1';
+const VERSION = 'kalkulator-v2';
 const FILES = [
   './',
   './index.html',
